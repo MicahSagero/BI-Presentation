@@ -1,0 +1,8 @@
+graph TD
+    A[Cleaned Data] --> B(Preprocessing)
+    B --> C{Model Training}
+    C --> D[Logistic Regression]
+    C --> E[Random Forest]
+    D --> F(Evaluation)
+    E --> F
+    F --> G{Managerial Decision}
